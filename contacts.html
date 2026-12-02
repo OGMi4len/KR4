@@ -1,80 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Контакты учебного интернет-магазина: телефон, e-mail, адрес и время работы.">
-    <title>Контакты — Учебный интернет-магазин</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Информация об учебной витрине и ответы на вопросы.">
+  <meta name="theme-color" content="#f1f3fb">
+  <title>Контакты и помощь — ShopProject</title>
+  <link rel="icon" href="images/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/product-data.js" defer></script>
+  <script src="js/product-demo.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
-<body id="top">
-<header class="site-header">
-    <div class="site-header__inner">
-        <a class="site-header__logo" href="index.html">ShopProject</a>
-        <nav class="site-nav" aria-label="Основная навигация">
-            <ul class="site-nav__list">
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
-                <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" aria-current="page" href="contacts.html">Контакты</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-            </ul>
-        </nav>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a>
+      <nav class="site-nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="contacts.html" aria-current="page">Контакты</a></nav>
+      <a class="cart-link" href="order.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg><span>Корзина</span><span class="cart-count" data-cart-count>0</span></a>
     </div>
-</header>
-
-<main class="page">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <a class="breadcrumbs__link" href="index.html">Главная</a>
-        <span class="breadcrumbs__current">Контакты</span>
-    </nav>
-
-    <section class="contacts-info">
-        <h1 class="contacts-info__title">Контакты</h1>
-        <p class="contacts-info__text">
-            Магазин работает только как учебный проект, поэтому данные ниже вымышленные.
-        </p>
-        <ul class="contacts">
-            <li class="contacts__item">Телефон: <a class="contacts__link" href="tel:+74950000000">+7 (495) 000-00-00</a></li>
-            <li class="contacts__item">E-mail: <a class="contacts__link" href="mailto:info@shopproject.ru">info@shopproject.ru</a></li>
-            <li class="contacts__item">Адрес: Москва, проспект Вернадского, 78</li>
-            <li class="contacts__item">Время работы: ежедневно с 10:00 до 20:00</li>
-        </ul>
-    </section>
-
-    <section class="feedback" id="feedback">
-        <h2 class="feedback__title">Обратная связь</h2>
-        <p class="feedback__text">
-            Заявку можно оставить через форму в модальном окне на главной странице:
-            выберите товар и нажмите «Заказать».
-        </p>
-        <a class="button button--primary" href="index.html#popular">Перейти к форме заявки</a>
-    </section>
-
-    <aside class="about">
-        <h2 class="about__title">Как добраться</h2>
-        <p class="about__text">
-            Пять минут пешком от метро «Юго-Западная». Вход со стороны двора,
-            второй этаж.
-        </p>
-    </aside>
-</main>
-
-<footer class="site-footer" id="contacts">
-    <h2 class="site-footer__title">Контакты</h2>
-    <ul class="contacts">
-        <li class="contacts__item">Телефон: <a class="contacts__link" href="tel:+74950000000">+7 (495) 000-00-00</a></li>
-        <li class="contacts__item">E-mail: <a class="contacts__link" href="mailto:info@shopproject.ru">info@shopproject.ru</a></li>
-        <li class="contacts__item">Адрес: Москва, проспект Вернадского, 78</li>
-        <li class="contacts__item">Время работы: ежедневно с 10:00 до 20:00</li>
-    </ul>
-    <p class="site-footer__text">&copy; 2026 Учебный проект</p>
-    <p class="site-footer__text">Дисциплина: Фронтенд и бэкенд разработка</p>
-</footer>
-
-<a href="#top" class="scroll-to-top" aria-label="Наверх">↑</a>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Контакты</span></nav>
+    <header class="page-intro"><p class="eyebrow">На связи</p><h1>Контакты и помощь</h1><p>Ответы о товарах, корзине и оформлении заявки.</p></header>
+    <div class="contacts-layout">
+      <section class="glass panel"><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-2a8 8 0 0 1 16 0v2m-16-2H3v7h4v-7H4Zm16 0h1v7h-4v-7h3Zm1 7c0 2-2 3-5 3h-3"/></svg></span><h2>О магазине</h2><p>ShopProject — учебная витрина техники. Можно посмотреть товары и попробовать оформление. Мы не принимаем оплату и не отправляем заказы.</p><a class="button primary" href="catalog.html">В каталог <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></section>
+      <section class="faq" aria-labelledby="general-faq">
+        <h2 id="general-faq">Частые вопросы</h2>
+        <details class="glass"><summary>Где посмотреть характеристики?</summary><p>Откройте нужный товар из каталога. У каждой модели своя страница с фотографией, описанием и таблицей.</p></details>
+        <details class="glass"><summary>Как поменять количество?</summary><p>Перейдите в корзину и нажмите «+» или «−» рядом с товаром. Итог пересчитается автоматически.</p></details>
+        <details class="glass"><summary>Отправляются ли данные заявки?</summary><p>Нет, форма проверяет поля в браузере. Личные данные не передаются и не сохраняются после проверки.</p></details>
+      </section>
+    </div>
+  </main>
+  <p class="toast" id="cart-toast" role="status"></p>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a><p>Техника и аксессуары для рабочего места.</p></div>
+      <nav aria-label="Ссылки в подвале"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="contacts.html" aria-current="page">Контакты</a><a href="order.html">Корзина</a></nav>
+      <p class="footer-note">© 2026 ShopProject<br>Учебная витрина · покупки и оплата не проводятся</p>
+    </div>
+  </footer>
 </body>
 </html>

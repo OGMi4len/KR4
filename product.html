@@ -1,226 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Карточка товара: беспроводные наушники ShopProject H1, характеристики, цена и заявка.">
-    <title>Наушники ShopProject H1 - Учебный интернет-магазин</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <script src="js/product-data.js" defer></script>
-    <script src="js/product-demo.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мягкие амбушюры, активное шумоподавление и до 30 часов музыки. Для работы, поездок и дней, когда хочется тишины.">
+  <meta name="theme-color" content="#f1f3fb">
+  <title>ShopProject H1 — ShopProject</title>
+  <link rel="icon" href="images/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/product-data.js" defer></script>
+  <script src="js/product-demo.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
-<body id="top">
-<header class="site-header">
-    <div class="site-header__inner">
-        <a class="site-header__logo" href="index.html">ShopProject</a>
-        <nav class="site-nav" aria-label="Основная навигация">
-            <ul class="site-nav__list">
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-                <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" aria-current="page" href="product.html">Товар</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-            </ul>
-        </nav>
+<body data-active-product="headphones">
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a>
+      <nav class="site-nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a></nav>
+      <a class="cart-link" href="order.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg><span>Корзина</span><span class="cart-count" data-cart-count>0</span></a>
     </div>
-</header>
-
-<main class="page">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <a class="breadcrumbs__link" href="index.html">Главная</a>
-        <a class="breadcrumbs__link" href="catalog.html">Каталог</a>
-        <span class="breadcrumbs__current">Наушники</span>
-    </nav>
-
-    <section class="product">
-        <!-- Бейдж "Хит продаж" -->
-        <div class="product__header">
-            <h1 class="product__title">Беспроводные наушники ShopProject H1</h1>
-            <span class="product__badge">Хит продаж</span>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><span aria-current="page">ShopProject H1</span></nav>
+    <section class="detail">
+      <div class="detail-photo glass"><picture class="detail-image"><img src="images/images-10.jpeg" srcset="images/images-10-240.jpeg 240w, images/images-10.jpeg 447w" sizes="(min-width: 768px) 45vw, 92vw" width="447" height="447" alt="Светлые накладные наушники с мягким сетчатым оголовьем" fetchpriority="high"></picture></div>
+      <div class="detail-info">
+        <p class="eyebrow">Беспроводные наушники</p><h1>ShopProject H1</h1>
+        <p class="detail-intro">Мягкие амбушюры, активное шумоподавление и до 30 часов музыки. Для работы, поездок и дней, когда хочется тишины.</p>
+        <ul class="feature-list"><li>До 30 часов без зарядки</li><li>Активное шумоподавление</li><li>Подключение к двум устройствам</li></ul>
+        <div class="detail-offer glass">
+          <p class="stock"><span></span>В наличии</p>
+          <p class="price"><strong>7 110 ₽</strong><del><span class="sr-only">До скидки: </span>7 900 ₽</del><span class="tag">−10%</span></p>
+          <div class="actions"><button type="button" class="button primary" data-add="headphones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg> В корзину</button><a class="button secondary" href="order.html">К корзине</a></div>
         </div>
-
-        <div class="product__layout">
-            <img class="product__image" src="images/images-10.jpeg" width="447" height="447"
-                 srcset="images/images-10-240.jpeg 240w, images/images-10.jpeg 447w"
-                 sizes="(min-width: 768px) 420px, 92vw" alt="Светлые накладные наушники с мягким оголовьем">
-
-            <div class="product__info">
-                <p class="product__description">
-                    Накладные наушники с активным шумоподавлением и временем работы до 30 часов.
-                    Складная конструкция, чехол в комплекте, быстрая зарядка за 10 минут даёт
-                    около 5 часов звука.
-                </p>
-                <p class="product__price">7900 руб.</p>
-                <p class="product__availability">В наличии, доставка по Москве за один день</p>
-                <a class="button button--primary product__button" href="order.html">Оставить заявку</a>
-            </div>
-        </div>
+      </div>
     </section>
-
-    <section class="product-specs" id="specs">
-        <h2 class="product-specs__title">Характеристики</h2>
-        <p class="table-hint" id="table-hint">На узком экране таблицу можно прокрутить вбок.</p>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="Таблица характеристик" aria-describedby="table-hint">
-        <table class="product-table">
-            <caption class="product-table__caption">Характеристики модели ShopProject H1</caption>
-            <thead>
-                <tr>
-                    <th scope="col">Параметр</th>
-                    <th scope="col">Значение</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><th scope="row">Тип</th><td>Накладные, закрытые</td></tr>
-                <tr><th scope="row">Подключение</th><td>Bluetooth 5.3, кабель 3.5 мм</td></tr>
-                <tr><th scope="row">Шумоподавление</th><td>Активное, два режима</td></tr>
-                <tr><th scope="row">Время работы</th><td>До 30 часов</td></tr>
-                <tr><th scope="row">Вес</th><td>265 грамм</td></tr>
-                <tr><th scope="row">Гарантия</th><td>12 месяцев</td></tr>
-            </tbody>
-        </table>
-        </div>
+    <section class="store-section glass specs" aria-labelledby="specs-title">
+      <p class="eyebrow">Детали</p><h2 id="specs-title">Характеристики</h2>
+      <p class="table-hint" id="table-hint">На узком экране таблицу можно прокрутить вбок.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Таблица характеристик" aria-describedby="table-hint"><table><caption class="sr-only">Характеристики ShopProject H1</caption>
+        <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead><tbody><tr><th scope="row">Подключение</th><td>Bluetooth 5.3, AUX</td></tr><tr><th scope="row">Автономность</th><td>До 30 ч</td></tr><tr><th scope="row">Зарядка</th><td>USB-C</td></tr><tr><th scope="row">Вес</th><td>250 г</td></tr><tr><th scope="row">В комплекте</th><td>Чехол, кабели USB-C и AUX</td></tr></tbody>
+      </table></div>
     </section>
-
-    <aside class="about">
-        <h2 class="about__title">Доставка и возврат</h2>
-        <p class="about__text">
-            Доставка по Москве в день заказа, по России - от двух дней. Вернуть товар
-            можно в течение 14 дней, если сохранён комплект поставки.
-        </p>
-    </aside>
-
-    <!-- Блок Отзывов (с формой) -->
-    <section class="reviews section">
-        <h2 class="section__title">Отзывы покупателей</h2>
-        <div class="reviews__grid">
-            <article class="review-card">
-                <div class="review-card__header">
-                    <div class="review-card__avatar">А</div>
-                    <div class="review-card__meta">
-                        <span class="review-card__author">Алексей М.</span>
-                        <span class="review-card__date">12 октября 2026</span>
-                    </div>
-                </div>
-                <div class="review-card__rating">★★★★★</div>
-                <p class="review-card__text">Отличные наушники! Шумоподавление работает на уровне дорогих брендов. Держат заряд действительно долго, за неделю использования заряжал всего один раз.</p>
-            </article>
-
-            <article class="review-card">
-                <div class="review-card__header">
-                    <div class="review-card__avatar">М</div>
-                    <div class="review-card__meta">
-                        <span class="review-card__author">Мария К.</span>
-                        <span class="review-card__date">5 октября 2026</span>
-                    </div>
-                </div>
-                <div class="review-card__rating">★★★★☆</div>
-                <p class="review-card__text">Очень удобные и легкие. Единственный минус — в комплекте нет переходника для самолета, но для повседневного использования идеально.</p>
-            </article>
-
-            <article class="review-card">
-                <div class="review-card__header">
-                    <div class="review-card__avatar">Д</div>
-                    <div class="review-card__meta">
-                        <span class="review-card__author">Дмитрий С.</span>
-                        <span class="review-card__date">28 сентября 2026</span>
-                    </div>
-                </div>
-                <div class="review-card__rating">★★★★★</div>
-                <p class="review-card__text">Брал для работы в офисе. Микрофон отлично передает голос, коллеги на созвонах не жалуются. Складная конструкция — супер.</p>
-            </article>
+    <section class="store-section faq"><h2>Вопрос о товаре</h2><details class="glass"><summary>Можно подключить их к ноутбуку и телефону одновременно?</summary><p>Да, Multipoint позволяет держать оба устройства подключёнными. Например, можно слушать музыку на ноутбуке и принять звонок с телефона.</p></details></section>
+    <section class="store-section"><div class="section-heading"><h2>Ещё в каталоге</h2><a class="text-link" href="catalog.html">Все товары <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+      <div class="products-grid related-grid"><article class="product-card" data-product-card="keyboard">
+      <a class="card-image" href="product-keyboard.html" aria-label="Открыть товар ShopProject K75"><picture class=""><img src="images/images-11.jpeg" srcset="images/images-11-240.jpeg 240w, images/images-11.jpeg 447w" sizes="(min-width: 1024px) 25vw, (min-width: 768px) 45vw, 90vw" width="447" height="447" alt="Белая компактная клавиатура с синими клавишами" loading="lazy"></picture></a>
+      <div class="card-body">
+        <p class="card-type">Механическая клавиатура</p><h3><a href="product-keyboard.html">ShopProject K75</a></h3>
+        <p class="price"><strong>6 500 ₽</strong></p>
+        <div class="card-actions">
+          <a class="text-link" href="product-keyboard.html" aria-label="Подробнее о ShopProject K75">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button type="button" class="icon-button" data-add="keyboard" aria-label="В корзину: ShopProject K75"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg></button>
         </div>
-
-        <!-- Форма для добавления отзыва -->
-        <div class="review-form-wrapper">
-            <h3 class="review-form__title">Оставить свой отзыв</h3>
-            <form class="review-form" action="#" method="post">
-                <div class="review-form__field">
-                    <label class="review-form__label" for="review-name">Ваше имя</label>
-                    <input class="review-form__input" type="text" id="review-name" name="name" placeholder="Например, Иван" required>
-                </div>
-
-                <div class="review-form__field">
-                    <label class="review-form__label" for="review-rating">Оценка</label>
-                    <select class="review-form__select" id="review-rating" name="rating" required>
-                        <option value="5">Отлично (5 звезд)</option>
-                        <option value="4">Хорошо (4 звезды)</option>
-                        <option value="3">Нормально (3 звезды)</option>
-                        <option value="2">Плохо (2 звезды)</option>
-                        <option value="1">Ужасно (1 звезда)</option>
-                    </select>
-                </div>
-
-                <div class="review-form__field">
-                    <label class="review-form__label" for="review-text">Текст отзыва</label>
-                    <textarea class="review-form__textarea" id="review-text" name="text" rows="4" placeholder="Поделитесь своими впечатлениями о товаре..." required></textarea>
-                </div>
-
-                <button class="button button--primary review-form__submit" type="submit">Отправить отзыв</button>
-            </form>
+      </div>
+    </article><article class="product-card" data-product-card="mouse">
+      <a class="card-image" href="product-mouse.html" aria-label="Открыть товар ShopProject M63"><picture class=""><img src="images/images-12.jpeg" srcset="images/images-12-240.jpeg 240w, images/images-12.jpeg 365w" sizes="(min-width: 1024px) 25vw, (min-width: 768px) 45vw, 90vw" width="365" height="547" alt="Чёрная мышь с цветной подсветкой и компактным USB-приёмником" loading="lazy"></picture></a><span class="tag card-tag">Лёгкая</span>
+      <div class="card-body">
+        <p class="card-type">Беспроводная мышь</p><h3><a href="product-mouse.html">ShopProject M63</a></h3>
+        <p class="price"><strong>4 200 ₽</strong></p>
+        <div class="card-actions">
+          <a class="text-link" href="product-mouse.html" aria-label="Подробнее о ShopProject M63">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button type="button" class="icon-button" data-add="mouse" aria-label="В корзину: ShopProject M63"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg></button>
         </div>
+      </div>
+    </article><article class="product-card" data-product-card="hub">
+      <a class="card-image" href="product-hub.html" aria-label="Открыть товар ShopProject U4"><picture class=""><img src="images/images-13.jpeg" srcset="images/images-13-240.jpeg 240w, images/images-13.jpeg 447w" sizes="(min-width: 1024px) 25vw, (min-width: 768px) 45vw, 90vw" width="447" height="447" alt="Чёрный USB-хаб с четырьмя синими портами и коротким кабелем" loading="lazy"></picture></a><span class="tag card-tag">Нет в наличии</span>
+      <div class="card-body">
+        <p class="card-type">USB-хаб</p><h3><a href="product-hub.html">ShopProject U4</a></h3>
+        <p class="price"><strong>1 900 ₽</strong></p>
+        <div class="card-actions">
+          <a class="text-link" href="product-hub.html" aria-label="Подробнее о ShopProject U4">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button type="button" class="icon-button" data-add="hub" aria-label="В корзину: ShopProject U4" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg></button>
+        </div>
+      </div>
+    </article></div>
     </section>
-
-    <!-- Блок FAQ -->
-        <!-- МЕГА-РАСШИРЕННЫЙ Блок FAQ -->
-    <section class="faq-section section">
-        <h2 class="section__title">Часто задаваемые вопросы</h2>
-        <div class="faq-list">
-
-            <details class="faq-item">
-                <summary class="faq-item__question">Есть ли шумоподавление в микрофоне во время звонков и как оно работает?</summary>
-                <p class="faq-item__answer">Да, в наушниках установлено два высокочувствительных направленных микрофона с технологией ENC (Environmental Noise Cancellation — подавление окружающего шума). Эта система анализирует звуковые волны вокруг вас и создает противоположные звуковые волны, чтобы нейтрализовать фоновый шум (шум улицы, метро, офиса или кафе). Благодаря этому собеседники на другом конце провода слышат только ваш голос, без лишних помех. Технология особенно эффективна при разговорах на улице или в оживленных местах, делая ваши звонки максимально комфортными и разборчивыми.</p>
-            </details>
-
-            <details class="faq-item">
-                <summary class="faq-item__question">Можно ли подключить наушники к двум устройствам одновременно (Multipoint)?</summary>
-                <p class="faq-item__answer">Да, модель поддерживает современную технологию Multipoint, которая позволяет одновременно держать активное подключение к двум устройствам (например, к рабочему ноутбуку и личному смартфону). Сценарий использования очень удобен: вы слушаете музыку или работаете на компьютере, и в этот момент на смартфон поступает входящий звонок. Наушники автоматически переключатся на смартфон, чтобы вы могли ответить. Как только звонок завершится, звук плавно вернется к ноутбуку, и вам не придется вручную переподключать Bluetooth. Это идеальное решение для тех, кто совмещает работу и личные дела.</p>
-            </details>
-
-            <details class="faq-item">
-                <summary class="faq-item__question">Что именно входит в комплект поставки и есть ли чехол?</summary>
-                <p class="faq-item__answer">В фирменную коробку входит всё необходимое для полноценного использования: сами наушники ShopProject H1, жесткий чехол-футляр для безопасного хранения и переноски (он защищает от пыли и случайных ударов в сумке), кабель USB Type-C для зарядки, а также аудиокабель 3.5 мм (AUX). Наличие аудиокабеля — важное преимущество: если аккумулятор разрядится в дороге, или если вы захотите подключить наушники к проводному источнику (например, к старому плееру, компьютеру или бортовой системе самолета), вы всегда сможете это сделать без задержек звука.</p>
-            </details>
-
-            <details class="faq-item">
-                <summary class="faq-item__question">Сколько времени занимает полная зарядка и что такое быстрая зарядка?</summary>
-                <p class="faq-item__answer">Полная зарядка аккумулятора от нуля до 100% занимает около 2 часов при использовании стандартного блока питания. Однако, благодаря функции быстрой зарядки (Fast Charge), всего 10 минут подключения к сети дают вам около 5 часов автономной работы. Это спасает в ситуациях, когда вы опаздываете на встречу или собираетесь в дорогу, а наушники разрядились. В режиме ожидания наушники также потребляют минимум энергии, поэтому они не разрядятся за ночь, если вы забудете их выключить.</p>
-            </details>
-
-            <details class="faq-item">
-                <summary class="faq-item__question">Есть ли гарантия на товар и как ее получить?</summary>
-                <p class="faq-item__answer">Да, на все наушники ShopProject предоставляется официальная гарантия сроком 12 месяцев с момента покупки. Для получения гарантийного обслуживания вам необходимо сохранить чек или электронный билет, а также заводскую упаковку и полный комплект поставки. Гарантия распространяется на любые технические неисправности, не связанные с механическими повреждениями (например, если перестал работать Bluetooth-модуль, сломался разъем зарядки или пропал звук в одном из динамиков). В случае поломки мы бесплатно отремонтируем устройство или заменим его на новое.</p>
-            </details>
-
-            <details class="faq-item">
-                <summary class="faq-item__question">Можно ли вернуть товар, если он не подошел по каким-то причинам?</summary>
-                <p class="faq-item__answer">Согласно Закону о защите прав потребителей, вы можете вернуть или обменять товар надлежащего качества (то есть исправный) в течение 14 дней с момента покупки. Главные условия: сохранение товарного вида (отсутствие царапин, потертостей и следов эксплуатации), наличие полного комплекта поставки и оригинальной упаковки. Процедура возврата проста: свяжитесь с нашей службой поддержки, заполните заявление, и мы вернем деньги на ту же банковскую карту, с которой производилась оплата, в течение 3-5 рабочих дней. Обратная доставка при возврате качественного товара осуществляется за счет покупателя.</p>
-            </details>
-
-            <details class="faq-item">
-                <summary class="faq-item__question">Как ухаживать за наушниками, чтобы они прослужили долго?</summary>
-                <p class="faq-item__answer">Для долгой службы наушников рекомендуется соблюдать несколько простых правил. Во-первых, протирайте амбушюры и корпус сухой мягкой тканью (не используйте спиртовые растворы, они могут повредить покрытие). Во-вторых, избегайте попадания влаги и пыли в разъемы, всегда закрывайте порт зарядки, когда он не используется. В-третьих, не оставляйте наушники под прямыми солнечными лучами и не храните их при экстремальных температурах. При правильном уходе аккумулятор сохранит свою емкость на долгие годы, а оголовье и амбушюры не потеряют свою форму.</p>
-            </details>
-
-        </div>
-    </section>
-
-</main>
-
-<footer class="site-footer" id="contacts">
-    <h2 class="site-footer__title">Контакты</h2>
-    <ul class="contacts">
-        <li class="contacts__item">Телефон: <a class="contacts__link" href="tel:+74950000000">+7 (495) 000-00-00</a></li>
-        <li class="contacts__item">E-mail: <a class="contacts__link" href="mailto:info@shopproject.ru">info@shopproject.ru</a></li>
-        <li class="contacts__item">Адрес: Москва, проспект Вернадского, 78</li>
-        <li class="contacts__item">Время работы: ежедневно с 10:00 до 20:00</li>
-    </ul>
-    <p class="site-footer__text">&copy; 2026 Учебный проект</p>
-    <p class="site-footer__text">Дисциплина: Фронтенд и бэкенд разработка</p>
-</footer>
-
-<a href="#top" class="scroll-to-top" aria-label="Наверх">↑</a>
+  </main>
+  <p class="toast" id="cart-toast" role="status"></p>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a><p>Техника и аксессуары для рабочего места.</p></div>
+      <nav aria-label="Ссылки в подвале"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a><a href="order.html">Корзина</a></nav>
+      <p class="footer-note">© 2026 ShopProject<br>Учебная витрина · покупки и оплата не проводятся</p>
+    </div>
+  </footer>
 </body>
 </html>

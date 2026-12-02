@@ -1,35 +1,28 @@
-/* ПР 15. Четыре функции и результаты в консоли страницы товара. */
+/* ПР 15: объект, арифметика, сравнения и логические условия. */
+const rubles = new Intl.NumberFormat('ru-RU', {
+    style: 'currency', currency: 'RUB', maximumFractionDigits: 0
+});
 function formatPrice(value) {
-    return new Intl.NumberFormat('ru-RU', {
-        style: 'currency', currency: 'RUB', maximumFractionDigits: 0
-    }).format(value);
+    return rubles.format(value);
 }
-
 function calculateDiscount(product) {
-    return product.price * product.discountPercent / 100;
+    return Math.floor(product.price * product.discountPercent / 100);
 }
-
 function getProductStatus(product) {
     if (!product.inStock) return 'Нет в наличии';
     if (product.inStock && product.discountPercent > 0) return 'В наличии со скидкой';
     return 'В наличии';
 }
-
 function describeProduct(product) {
-    const finalPrice = product.price - calculateDiscount(product);
-    return `${product.name} — ${formatPrice(finalPrice)}, ${getProductStatus(product)}`;
+    return `${product.type} ${product.name} — ${formatPrice(product.price - calculateDiscount(product))}. ${getProductStatus(product)}.`;
 }
-
-console.group('ПР 15 — ShopProject');
-console.log('Объект товара:', exampleProduct);
-console.log('Базовая цена:', formatPrice(exampleProduct.price));
-console.log('Размер скидки:', formatPrice(calculateDiscount(exampleProduct)));
-console.table([
-    exampleProduct,
-    {...exampleProduct, discountPercent: 0},
-    {...exampleProduct, discountPercent: 0, inStock: false}
-].map(product => ({
-    'Статус': getProductStatus(product),
-    'Описание': describeProduct(product)
-})));
-console.groupEnd();
+const activeProduct = SHOP_PRODUCTS.find(item => item.id === document.body.dataset.activeProduct);
+if (activeProduct) {
+    console.group('ПР 15 — ' + activeProduct.name);
+    console.log('Объект товара:', activeProduct);
+    console.log('Цена:', formatPrice(activeProduct.price));
+    console.log('Скидка:', formatPrice(calculateDiscount(activeProduct)));
+    console.log('Статус:', getProductStatus(activeProduct));
+    console.log('Описание:', describeProduct(activeProduct));
+    console.groupEnd();
+}
