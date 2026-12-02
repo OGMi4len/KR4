@@ -1,153 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Форма оформления заявки учебного интернет-магазина.">
-    <title>Оформление заявки - Учебный интернет-магазин</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <script src="js/main.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Корзина с количеством, итоговой суммой и учебной формой.">
+  <meta name="theme-color" content="#f1f3fb">
+  <title>Корзина и заявка — ShopProject</title>
+  <link rel="icon" href="images/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/product-data.js" defer></script>
+  <script src="js/product-demo.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
-<body id="top">
-<header class="site-header">
-    <div class="site-header__inner">
-        <a class="site-header__logo" href="index.html">ShopProject</a>
-        <nav class="site-nav" aria-label="Основная навигация">
-            <ul class="site-nav__list">
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
-                <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" aria-current="page" href="order.html">Заявка</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-            </ul>
-        </nav>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a>
+      <nav class="site-nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a></nav>
+      <a class="cart-link" href="order.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg><span>Корзина</span><span class="cart-count" data-cart-count>0</span></a>
     </div>
-</header>
-
-<main class="page">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <a class="breadcrumbs__link" href="index.html">Главная</a>
-        <span class="breadcrumbs__current">Заявка</span>
-    </nav>
-
-    <section class="order">
-        <h1 class="order__title">Оформление заявки</h1>
-        <p class="order__text">
-            Заполните форму, чтобы проверить учебную заявку.
-            Поля со звёздочкой обязательны.
-        </p>
-
-        <form class="order-form" id="order-form" action="#" method="post" novalidate>
-            <div class="order-form__field">
-                <label class="order-form__label" for="order-name">Имя *</label>
-                <input
-                    class="order-form__input"
-                    id="order-name"
-                    name="name"
-                    type="text"
-                    placeholder="Введите ваше имя"
-                    minlength="2"
-                    autocomplete="given-name"
-                    required
-                >
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Корзина</span></nav>
+    <header class="page-intro"><p class="eyebrow">Ваш заказ</p><h1>Корзина</h1><p>Проверьте товары и количество перед оформлением.</p></header>
+    <div class="checkout">
+      <div>
+        <section class="glass panel" aria-labelledby="cart-title">
+          <h2 id="cart-title">Выбранные товары</h2>
+          <p id="cart-empty">В корзине пока ничего нет. <a href="catalog.html">Перейти в каталог</a></p>
+          <ul id="cart-items" class="cart-items"></ul>
+          <noscript><p>Для корзины нужен JavaScript.</p></noscript>
+        </section>
+        <section class="glass panel checkout-form" id="checkout-section" aria-labelledby="checkout-title" hidden>
+          <h2 id="checkout-title">Данные для заявки</h2>
+          <p>Это учебное оформление. Данные не отправляются, оплата не проводится.</p>
+          <form id="order-form" method="post" action="order.html">
+            <div class="form-grid">
+              <div><label for="order-name">Имя</label><input id="order-name" autocomplete="given-name" minlength="2" required></div>
+              <div><label for="order-email">Электронная почта</label><input id="order-email" type="email" autocomplete="email" required></div>
+              <div><label for="order-phone">Телефон (необязательно)</label><input id="order-phone" type="tel" autocomplete="tel"></div>
+              <div><label for="order-method">Получение</label><select id="order-method"><option>Самовывоз</option><option>Доставка</option></select></div>
+              <div class="field-wide"><label for="order-comment">Комментарий (необязательно)</label><textarea id="order-comment" rows="3" maxlength="500"></textarea></div>
             </div>
-
-            <div class="order-form__field">
-                <label class="order-form__label" for="order-email">E-mail *</label>
-                <input
-                    class="order-form__input"
-                    id="order-email"
-                    name="email"
-                    type="email"
-                    placeholder="example@mail.ru"
-                    autocomplete="email"
-                    required
-                >
-            </div>
-
-            <div class="order-form__field">
-                <label class="order-form__label" for="order-phone">Телефон *</label>
-                <input
-                    class="order-form__input"
-                    id="order-phone"
-                    name="phone"
-                    type="tel"
-                    inputmode="tel"
-                    placeholder="+7 (900) 000-00-00"
-                    pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$"
-                    required
-                >
-                <small class="order-form__hint">Формат: +7 (900) 000-00-00</small>
-            </div>
-
-            <div class="order-form__field">
-                <label class="order-form__label" for="order-product">Товар *</label>
-                <select class="order-form__select" id="order-product" name="selected-product" required>
-                    <option value="">Выберите товар</option>
-                    <option value="Наушники">Наушники, 7900 руб.</option>
-                    <option value="Клавиатура">Клавиатура, 6500 руб.</option>
-                    <option value="Мышь">Мышь, 4200 руб.</option>
-                    <option value="Коврик для мыши">Коврик для мыши, 1200 руб.</option>
-                    <option value="Веб-камера">Веб-камера, 5300 руб.</option>
-                    <option value="USB-хаб">USB-хаб, 1900 руб.</option>
-                </select>
-            </div>
-
-            <div class="order-form__field">
-                <label class="order-form__label" for="order-date">Удобная дата связи</label>
-                <input class="order-form__input" id="order-date" name="date" type="date">
-            </div>
-
-            <div class="order-form__field">
-                <label class="order-form__label" for="order-comment">Комментарий</label>
-                <textarea
-                    class="order-form__textarea"
-                    id="order-comment"
-                    name="comment"
-                    rows="4"
-                    placeholder="Адрес доставки, удобное время звонка"
-                ></textarea>
-            </div>
-
-            <div class="order-form__field order-form__field--checkbox">
-                <label class="order-form__label">
-                    <input class="order-form__checkbox" id="order-agreement" name="agreement" type="checkbox" required>
-                    Я согласен на обработку данных *
-                </label>
-            </div>
-
-            <div class="order-form__actions">
-                <a class="button button--secondary" href="catalog.html">Вернуться в каталог</a>
-                <button class="button button--primary" type="submit">Отправить заявку</button>
-            </div>
-        </form>
-        <p class="success-message" id="success-message" role="status" hidden>Учебная заявка проверена. Данные остались в браузере.</p>
-    </section>
-
-    <aside class="about">
-        <h2 class="about__title">Что дальше</h2>
-        <p class="about__text">
-            Заявка пока никуда не отправляется: проект учебный, backend появится
-            в следующих контрольных работах. Данные проверяются только в браузере.
-        </p>
-    </aside>
-</main>
-
-<footer class="site-footer" id="contacts">
-    <h2 class="site-footer__title">Контакты</h2>
-    <ul class="contacts">
-        <li class="contacts__item">Телефон: <a class="contacts__link" href="tel:+74950000000">+7 (495) 000-00-00</a></li>
-        <li class="contacts__item">E-mail: <a class="contacts__link" href="mailto:info@shopproject.ru">info@shopproject.ru</a></li>
-        <li class="contacts__item">Адрес: Москва, проспект Вернадского, 78</li>
-        <li class="contacts__item">Время работы: ежедневно с 10:00 до 20:00</li>
-    </ul>
-    <p class="site-footer__text">&copy; 2026 Учебный проект</p>
-    <p class="site-footer__text">Дисциплина: Фронтенд и бэкенд разработка</p>
-</footer>
-
-<a href="#top" class="scroll-to-top" aria-label="Наверх">↑</a>
+            <label class="checkbox"><input type="checkbox" required> Я понимаю, что это пробное оформление</label>
+            <button type="submit" class="button primary">Проверить заявку <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+          </form>
+        </section>
+        <section class="glass panel confirmation" id="order-done" hidden><h2 tabindex="-1">Заявка проверена</h2><p>Форма прошла проверку. Данные не отправлены, заказ и оплата не созданы.</p><a class="button secondary" href="catalog.html">Вернуться в каталог</a></section>
+      </div>
+      <aside class="glass panel totals" aria-labelledby="total-title">
+        <h2 id="total-title">Итого</h2>
+        <dl><div><dt>Товаров</dt><dd id="total-count">0</dd></div><div><dt>Скидка</dt><dd id="total-discount">0 ₽</dd></div><div class="total-row"><dt>К оплате</dt><dd id="total-price">0 ₽</dd></div></dl>
+        <a class="button secondary" href="catalog.html">Продолжить выбор</a>
+      </aside>
+    </div>
+  </main>
+  <p class="toast" id="cart-toast" role="status"></p>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a><p>Техника и аксессуары для рабочего места.</p></div>
+      <nav aria-label="Ссылки в подвале"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a><a href="order.html">Корзина</a></nav>
+      <p class="footer-note">© 2026 ShopProject<br>Учебная витрина · покупки и оплата не проводятся</p>
+    </div>
+  </footer>
 </body>
 </html>

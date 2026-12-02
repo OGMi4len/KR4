@@ -1,16 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://OGMi4len.github.io/kr1-html-css-shop/</loc>
-  </url>
-  <url>
-    <loc>https://OGMi4len.github.io/kr1-html-css-shop/catalog.html</loc>
-  </url>
-  <url>
-    <loc>https://OGMi4len.github.io/kr1-html-css-shop/contacts.html</loc>
-  </url>
-
+  <url><loc>https://ogmi4len.github.io/KR4/index.html</loc></url>
+  <url><loc>https://ogmi4len.github.io/KR4/catalog.html</loc></url>
+  <url><loc>https://ogmi4len.github.io/KR4/product.html</loc></url>
+  <url><loc>https://ogmi4len.github.io/KR4/product-keyboard.html</loc></url>
+  <url><loc>https://ogmi4len.github.io/KR4/product-mouse.html</loc></url>
+  <url><loc>https://ogmi4len.github.io/KR4/product-hub.html</loc></url>
+  <url><loc>https://ogmi4len.github.io/KR4/order.html</loc></url>
+  <url><loc>https://ogmi4len.github.io/KR4/contacts.html</loc></url>
 </urlset>
-
-</urlset>
-

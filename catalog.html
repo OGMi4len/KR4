@@ -1,158 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Каталог товаров учебного интернет-магазина: наушники, клавиатуры, мыши и аксессуары.">
-    <title>Каталог товаров - Учебный интернет-магазин</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <script src="js/main.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Поиск, фильтрация и сортировка товаров ShopProject.">
+  <meta name="theme-color" content="#f1f3fb">
+  <title>Каталог — ShopProject</title>
+  <link rel="icon" href="images/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/product-data.js" defer></script>
+  <script src="js/product-demo.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
-<body id="top">
-<header class="site-header">
-    <div class="site-header__inner">
-        <a class="site-header__logo" href="index.html">ShopProject</a>
-        <nav class="site-nav" aria-label="Основная навигация">
-            <ul class="site-nav__list">
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-                <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" aria-current="page" href="catalog.html">Каталог</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-                <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-            </ul>
-        </nav>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a>
+      <nav class="site-nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="catalog.html" aria-current="page">Каталог</a><a href="contacts.html">Контакты</a></nav>
+      <a class="cart-link" href="order.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg><span>Корзина</span><span class="cart-count" data-cart-count>0</span></a>
     </div>
-</header>
-
-<main class="page">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <a class="breadcrumbs__link" href="index.html">Главная</a>
-        <span class="breadcrumbs__current">Каталог</span>
-    </nav>
-
-    <section class="catalog">
-        <h1 class="catalog__title">Каталог товаров</h1>
-        <p class="catalog__text">
-            Учебный каталог компьютерной периферии. Отметьте категорию или задайте
-            диапазон цены и нажмите «Применить», чтобы сузить список.
-        </p>
-    </section>
-
-    <section class="catalog-layout" id="goods">
-        <aside class="catalog-filters">
-            <h2 class="catalog-filters__title">Фильтры</h2>
-            <form class="catalog-filters__form" id="catalog-filters">
-                <fieldset class="catalog-filters__group">
-                    <legend class="catalog-filters__legend">Категория</legend>
-                    <label class="catalog-filters__option">
-                        <input class="catalog-filters__checkbox" type="checkbox" name="category" value="all">
-                        Все товары
-                    </label>
-                    <label class="catalog-filters__option">
-                        <input class="catalog-filters__checkbox" type="checkbox" name="category" value="popular">
-                        Популярные
-                    </label>
-                    <label class="catalog-filters__option">
-                        <input class="catalog-filters__checkbox" type="checkbox" name="category" value="new">
-                        Новинки
-                    </label>
-                </fieldset>
-
-                <fieldset class="catalog-filters__group">
-                    <legend class="catalog-filters__legend">Цена, руб.</legend>
-                    <label class="catalog-filters__label" for="price-from">От</label>
-                    <input class="catalog-filters__input" id="price-from" name="price-from" type="number" min="0" placeholder="0">
-                    <label class="catalog-filters__label" for="price-to">До</label>
-                    <input class="catalog-filters__input" id="price-to" name="price-to" type="number" min="0" placeholder="8000">
-                </fieldset>
-
-                <div class="catalog-filters__actions">
-                    <button class="button button--primary" type="submit">Применить</button>
-                    <button class="button button--secondary" type="reset">Сбросить</button>
-                </div>
-            </form>
-        </aside>
-
-        <section class="catalog-products">
-            <h2 class="catalog-products__title">Список товаров</h2>
-            <p class="catalog-products__status" id="catalog-status" role="status">Показано товаров: 4 из 4</p>
-            <div class="products-grid">
-
-                <!-- Карточка 1: Наушники -->
-<article class="product-card product-card--featured" data-category="popular" data-price="7900">
-    <img class="product-card__image" src="images/images-10.jpeg" width="447" height="447"
-                 srcset="images/images-10-240.jpeg 240w, images/images-10.jpeg 447w"
-                 sizes="(min-width: 1024px) 235px, (min-width: 768px) 43vw, 87vw" alt="Светлые накладные наушники с мягким оголовьем" loading="lazy">
-    <span class="product-card__badge">Хит</span>
-    <h3 class="product-card__title">Наушники</h3>
-    <p class="product-card__description">Беспроводные, с шумоподавлением, до 30 часов работы.</p>
-    <p class="product-card__price">Цена: 7900 руб.</p>
-    <a class="button button--primary product-card__button" href="product.html">Подробнее</a>
-</article>
-
-<!-- Карточка 2: Клавиатура -->
-<article class="product-card" data-category="popular" data-price="6500">
-    <img class="product-card__image" src="images/images-11.jpeg" width="447" height="447"
-                 srcset="images/images-11-240.jpeg 240w, images/images-11.jpeg 447w"
-                 sizes="(min-width: 1024px) 235px, (min-width: 768px) 43vw, 87vw" alt="Белая компактная клавиатура с синими клавишами" loading="lazy">
-    <h3 class="product-card__title">Клавиатура</h3>
-    <p class="product-card__description">Механическая, формат 75%, подсветка.</p>
-    <p class="product-card__price">Цена: 6500 руб.</p>
-    <a class="button button--primary product-card__button" href="product.html">Подробнее</a>
-</article>
-
-<!-- Карточка 3: Мышь -->
-<article class="product-card product-card--recommended" data-category="popular" data-price="4200">
-    <img class="product-card__image" src="images/images-12.jpeg" width="365" height="547"
-                 srcset="images/images-12-240.jpeg 240w, images/images-12.jpeg 365w"
-                 sizes="(min-width: 1024px) 235px, (min-width: 768px) 43vw, 87vw" alt="Чёрная мышь с цветной подсветкой и USB-приёмником" loading="lazy">
-    <span class="product-card__badge product-card__badge--recommended">Выбор редакции</span>
-    <h3 class="product-card__title">Мышь</h3>
-    <p class="product-card__description">Беспроводная, вес 63 грамма, для работы и игр.</p>
-    <p class="product-card__price">Цена: 4200 руб.</p>
-    <a class="button button--primary product-card__button" href="product.html">Подробнее</a>
-</article>
-
-                <article class="product-card product-card--out-of-stock" data-category="new" data-price="1900">
-                  <img class="product-card__image" src="images/images-13.jpeg" width="447" height="447"
-                 srcset="images/images-13-240.jpeg 240w, images/images-13.jpeg 447w"
-                 sizes="(min-width: 1024px) 235px, (min-width: 768px) 43vw, 87vw" alt="Чёрный USB-хаб с четырьмя синими портами и коротким кабелем" loading="lazy">
-                    <span class="product-card__badge product-card__badge--muted">Нет в наличии</span>
-                    <h3 class="product-card__title">USB-хаб</h3>
-                    <p class="product-card__description">Четыре порта USB 3.0, алюминиевый корпус.</p>
-                    <p class="product-card__price">Цена: 1900 руб.</p>
-                    <button class="button button--primary button--disabled product-card__button" type="button" disabled>
-                        Нет в наличии
-                    </button>
-                </article>
-            </div>
-        </section>
-    </section>
-
-    <aside class="about">
-        <h2 class="about__title">Как оформить заказ</h2>
-        <p class="about__text">
-            Нажмите «Подробнее», чтобы открыть карточку товара, или сразу перейдите
-            на страницу <a href="order.html">оформления заявки</a>. Менеджер свяжется
-            с вами в рабочее время.
-        </p>
-    </aside>
-</main>
-
-<footer class="site-footer" id="contacts">
-    <h2 class="site-footer__title">Контакты</h2>
-    <ul class="contacts">
-        <li class="contacts__item">Телефон: <a class="contacts__link" href="tel:+74950000000">+7 (495) 000-00-00</a></li>
-        <li class="contacts__item">E-mail: <a class="contacts__link" href="mailto:info@shopproject.ru">info@shopproject.ru</a></li>
-        <li class="contacts__item">Адрес: Москва, проспект Вернадского, 78</li>
-        <li class="contacts__item">Время работы: ежедневно с 10:00 до 20:00</li>
-    </ul>
-    <p class="site-footer__text">&copy; 2026 Учебный проект</p>
-    <p class="site-footer__text">Дисциплина: Фронтенд и бэкенд разработка</p>
-</footer>
-<a href="#top" class="scroll-to-top" aria-label="Наверх">↑</a>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Каталог</span></nav>
+    <header class="page-intro"><p class="eyebrow">Выберите своё</p><h1>Каталог техники</h1><p>Четыре устройства для рабочего места, игр и музыки.</p></header>
+    <div class="catalog-layout">
+      <aside class="glass filters">
+        <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg> Фильтры</h2>
+        <form id="catalog-filters">
+          <label for="catalog-query">Поиск по товарам</label><input id="catalog-query" type="search" placeholder="Например, мышь">
+          <label for="catalog-category">Категория</label><select id="catalog-category"><option value="">Все категории</option><option value="audio">Аудио</option><option value="desktop">Периферия</option><option value="accessories">Аксессуары</option></select>
+          <fieldset><legend>Цена, ₽</legend><div class="price-range"><div><label for="price-from">От</label><input id="price-from" type="number" min="0" placeholder="0"></div><div><label for="price-to">До</label><input id="price-to" type="number" min="0" placeholder="7900"></div></div></fieldset>
+          <label class="checkbox"><input type="checkbox" id="catalog-stock"> Только в наличии</label>
+          <button class="button secondary" type="reset">Сбросить фильтры</button>
+        </form>
+      </aside>
+      <section class="catalog-main" aria-labelledby="results-title">
+        <div class="catalog-tools"><div><h2 id="results-title">Все товары</h2><p id="catalog-status" role="status">Найдено: 4</p></div>
+          <div><label class="sr-only" for="catalog-sort">Сортировка</label><select id="catalog-sort"><option value="default">По умолчанию</option><option value="low">Сначала дешевле</option><option value="high">Сначала дороже</option></select></div>
+        </div>
+        <p class="glass empty" id="catalog-empty" hidden>Товары не найдены. Попробуйте поменять фильтры.</p>
+        <div class="products-grid" id="catalog-results"><article class="product-card" data-product-card="headphones">
+      <a class="card-image" href="product.html" aria-label="Открыть товар ShopProject H1"><picture class=""><img src="images/images-10.jpeg" srcset="images/images-10-240.jpeg 240w, images/images-10.jpeg 447w" sizes="(min-width: 1024px) 25vw, (min-width: 768px) 45vw, 90vw" width="447" height="447" alt="Светлые накладные наушники с мягким сетчатым оголовьем" loading="lazy"></picture></a><span class="tag card-tag">−10%</span>
+      <div class="card-body">
+        <p class="card-type">Беспроводные наушники</p><h3><a href="product.html">ShopProject H1</a></h3>
+        <p class="price"><strong>7 110 ₽</strong><del><span class="sr-only">До скидки: </span>7 900 ₽</del></p>
+        <div class="card-actions">
+          <a class="text-link" href="product.html" aria-label="Подробнее о ShopProject H1">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button type="button" class="icon-button" data-add="headphones" aria-label="В корзину: ShopProject H1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg></button>
+        </div>
+      </div>
+    </article><article class="product-card" data-product-card="keyboard">
+      <a class="card-image" href="product-keyboard.html" aria-label="Открыть товар ShopProject K75"><picture class=""><img src="images/images-11.jpeg" srcset="images/images-11-240.jpeg 240w, images/images-11.jpeg 447w" sizes="(min-width: 1024px) 25vw, (min-width: 768px) 45vw, 90vw" width="447" height="447" alt="Белая компактная клавиатура с синими клавишами" loading="lazy"></picture></a>
+      <div class="card-body">
+        <p class="card-type">Механическая клавиатура</p><h3><a href="product-keyboard.html">ShopProject K75</a></h3>
+        <p class="price"><strong>6 500 ₽</strong></p>
+        <div class="card-actions">
+          <a class="text-link" href="product-keyboard.html" aria-label="Подробнее о ShopProject K75">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button type="button" class="icon-button" data-add="keyboard" aria-label="В корзину: ShopProject K75"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg></button>
+        </div>
+      </div>
+    </article><article class="product-card" data-product-card="mouse">
+      <a class="card-image" href="product-mouse.html" aria-label="Открыть товар ShopProject M63"><picture class=""><img src="images/images-12.jpeg" srcset="images/images-12-240.jpeg 240w, images/images-12.jpeg 365w" sizes="(min-width: 1024px) 25vw, (min-width: 768px) 45vw, 90vw" width="365" height="547" alt="Чёрная мышь с цветной подсветкой и компактным USB-приёмником" loading="lazy"></picture></a><span class="tag card-tag">Лёгкая</span>
+      <div class="card-body">
+        <p class="card-type">Беспроводная мышь</p><h3><a href="product-mouse.html">ShopProject M63</a></h3>
+        <p class="price"><strong>4 200 ₽</strong></p>
+        <div class="card-actions">
+          <a class="text-link" href="product-mouse.html" aria-label="Подробнее о ShopProject M63">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button type="button" class="icon-button" data-add="mouse" aria-label="В корзину: ShopProject M63"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg></button>
+        </div>
+      </div>
+    </article><article class="product-card" data-product-card="hub">
+      <a class="card-image" href="product-hub.html" aria-label="Открыть товар ShopProject U4"><picture class=""><img src="images/images-13.jpeg" srcset="images/images-13-240.jpeg 240w, images/images-13.jpeg 447w" sizes="(min-width: 1024px) 25vw, (min-width: 768px) 45vw, 90vw" width="447" height="447" alt="Чёрный USB-хаб с четырьмя синими портами и коротким кабелем" loading="lazy"></picture></a><span class="tag card-tag">Нет в наличии</span>
+      <div class="card-body">
+        <p class="card-type">USB-хаб</p><h3><a href="product-hub.html">ShopProject U4</a></h3>
+        <p class="price"><strong>1 900 ₽</strong></p>
+        <div class="card-actions">
+          <a class="text-link" href="product-hub.html" aria-label="Подробнее о ShopProject U4">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <button type="button" class="icon-button" data-add="hub" aria-label="В корзину: ShopProject U4" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1.5 13h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg></button>
+        </div>
+      </div>
+    </article></div>
+      </section>
+    </div>
+  </main>
+  <p class="toast" id="cart-toast" role="status"></p>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 22 8v8l-10 5.5L2 16V8Z M2 8l10 5.5L22 8m-10 5.5v8"/></svg></span><span>Shop<span class="brand-accent">Project</span></span></a><p>Техника и аксессуары для рабочего места.</p></div>
+      <nav aria-label="Ссылки в подвале"><a href="index.html">Главная</a><a href="catalog.html" aria-current="page">Каталог</a><a href="contacts.html">Контакты</a><a href="order.html">Корзина</a></nav>
+      <p class="footer-note">© 2026 ShopProject<br>Учебная витрина · покупки и оплата не проводятся</p>
+    </div>
+  </footer>
 </body>
 </html>
